@@ -245,6 +245,9 @@ app.delete("/admin/users/:id", authMiddleware, requireAdmin, (req, res) => {
         if (!userBe) {
             return res.status(404).json({
                 error: "User Not Found!"
+            });
+        };
+        
         };
 });
 
