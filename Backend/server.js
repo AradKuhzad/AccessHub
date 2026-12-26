@@ -202,6 +202,9 @@ app.patch("/admin/users/:id/role", authMiddleware, requireAdmin, (req, res) => {
             return res.status(400).json({
                 error: "Invalid User ID!"
             });
+        };
+
+        if (userRole !== 'ADMIN' && userRole !== 'USER') {
             });
         };
 });
