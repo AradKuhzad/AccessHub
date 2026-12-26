@@ -257,6 +257,9 @@ app.delete("/admin/users/:id", authMiddleware, requireAdmin, (req, res) => {
                 UserDelete: deleteU
             });
 });
+
+
+app.get("/profile", authMiddleware, (req, res) => {
         };
 });
 
