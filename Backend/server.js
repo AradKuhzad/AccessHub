@@ -223,6 +223,9 @@ app.patch("/admin/users/:id/role", authMiddleware, requireAdmin, (req, res) => {
                 UPDATE users SET role = ? WHERE id = ?
                 `).run(userRole, userId);
 
+             res.status(200).json({
+                message: "Successed!",
+                role: userRole
             });
         };
 });
