@@ -336,7 +336,10 @@ app.patch("/profile", authMiddleware, (req, res) => {
         return res.status(404).json({
             error: "User Not Found!"
         });
+    };
 
+    if (typeof newEmail !== "string" || newEmail.trim === "") {
+        return res.status(401).json({
 
 
 
