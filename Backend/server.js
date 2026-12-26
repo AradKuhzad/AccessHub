@@ -299,6 +299,9 @@ app.patch("/profile", authMiddleware, (req, res) => {
         return res.status(401).json({
             error: "Invalid Email!"
         });
+    };
+
+    const emailLogged = db.prepare(`
         };
 });
 
