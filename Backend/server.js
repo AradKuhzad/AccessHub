@@ -284,6 +284,9 @@ app.get("/profile", authMiddleware, (req, res) => {
             });
 });
 
+app.patch("/profile", authMiddleware, (req, res) => {
+    const { id, email, role } = req.user;
+    const newEmail = req.body.email;
         };
 });
 
