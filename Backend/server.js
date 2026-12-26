@@ -199,6 +199,9 @@ app.patch("/admin/users/:id/role", authMiddleware, requireAdmin, (req, res) => {
     const userId = Number(req.params.id);
     const userRole = req.body.role;
             if (!Number.isInteger(userId) || userId <= 0) {
+            return res.status(400).json({
+                error: "Invalid User ID!"
+            });
             });
         };
 });
