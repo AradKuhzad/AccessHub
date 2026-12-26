@@ -305,6 +305,9 @@ app.patch("/profile", authMiddleware, (req, res) => {
         SELECT id, email FROM users WHERE id = ?
         `).get(id);
 
+        if (!emailLogged) {
+            return res.status(401).json({
+                error: "Invalid Email!"
         };
 });
 
