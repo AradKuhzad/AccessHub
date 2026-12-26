@@ -275,6 +275,9 @@ app.get("/profile", authMiddleware, (req, res) => {
 
             if (!userId) {
                 return res.status(404).json({
+                    error: "User Not Found!"
+                });
+            };
         };
 });
 
