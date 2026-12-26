@@ -278,6 +278,9 @@ app.get("/profile", authMiddleware, (req, res) => {
                     error: "User Not Found!"
                 });
             };
+            res.status(200).json({
+                message: "Successed",
+                UserInfo: userId
         };
 });
 
