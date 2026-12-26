@@ -239,6 +239,9 @@ app.delete("/admin/users/:id", authMiddleware, requireAdmin, (req, res) => {
     };
 
     const userBe = db.prepare(`
+        SELECT id, email, role FROM users WHERE id = ?
+        `).get(userId);
+
         };
 });
 
