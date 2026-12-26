@@ -296,6 +296,9 @@ app.patch("/profile", authMiddleware, (req, res) => {
     };
 
     if (typeof newEmail !== "string" || newEmail.trim === "") {
+        return res.status(401).json({
+            error: "Invalid Email!"
+        });
         };
 });
 
