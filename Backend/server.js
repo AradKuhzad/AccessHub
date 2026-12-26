@@ -227,6 +227,9 @@ app.patch("/admin/users/:id/role", authMiddleware, requireAdmin, (req, res) => {
                 message: "Successed!",
                 role: userRole
             });
+});
+
+app.delete("/admin/users/:id", authMiddleware, requireAdmin, (req, res) => {
         };
 });
 
