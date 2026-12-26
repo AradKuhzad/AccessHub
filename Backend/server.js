@@ -242,6 +242,9 @@ app.delete("/admin/users/:id", authMiddleware, requireAdmin, (req, res) => {
         SELECT id, email, role FROM users WHERE id = ?
         `).get(userId);
 
+        if (!userBe) {
+            return res.status(404).json({
+                error: "User Not Found!"
         };
 });
 
