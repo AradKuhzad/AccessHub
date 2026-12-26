@@ -214,6 +214,9 @@ app.patch("/admin/users/:id/role", authMiddleware, requireAdmin, (req, res) => {
             `).get(userId);
         
             if (!userBe) {
+                return res.status(404).json({
+                    error: "User Not Found!"
+                });
             });
         };
 });
