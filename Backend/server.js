@@ -272,6 +272,9 @@ app.get("/profile", authMiddleware, (req, res) => {
         const userId = db.prepare(`
             SELECT id, email, role FROM users WHERE id = ?
             `).get(id);
+
+            if (!userId) {
+                return res.status(404).json({
         };
 });
 
