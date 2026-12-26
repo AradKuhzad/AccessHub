@@ -281,6 +281,9 @@ app.get("/profile", authMiddleware, (req, res) => {
             res.status(200).json({
                 message: "Successed",
                 UserInfo: userId
+            });
+});
+
         };
 });
 
