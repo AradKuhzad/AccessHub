@@ -220,6 +220,9 @@ app.patch("/admin/users/:id/role", authMiddleware, requireAdmin, (req, res) => {
             };
             
            const role = db.prepare(`
+                UPDATE users SET role = ? WHERE id = ?
+                `).run(userRole, userId);
+
             });
         };
 });
