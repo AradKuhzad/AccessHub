@@ -287,6 +287,9 @@ app.get("/profile", authMiddleware, (req, res) => {
 app.patch("/profile", authMiddleware, (req, res) => {
     const { id, email, role } = req.user;
     const newEmail = req.body.email;
+        if (!Number.isInteger(id) || id <= 0 ||
+        typeof email !== 'string' || email.trim() === "" ||
+        role !== "ADMIN" && role !== "USER") {
         };
 });
 
