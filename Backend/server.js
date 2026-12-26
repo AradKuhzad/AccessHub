@@ -205,6 +205,9 @@ app.patch("/admin/users/:id/role", authMiddleware, requireAdmin, (req, res) => {
         };
 
         if (userRole !== 'ADMIN' && userRole !== 'USER') {
+            return res.status(400).json({
+                error: "Invalid Role!"
+            });
             });
         };
 });
