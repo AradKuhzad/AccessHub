@@ -344,6 +344,9 @@ app.patch("/profile", authMiddleware, (req, res) => {
         });
     };
 
+    const emailLogged = db.prepare(`
+        SELECT id, email FROM users WHERE id = ?
+        `).get(id);
 
 
 
