@@ -196,6 +196,9 @@ app.get("/admin/users/:id", authMiddleware, requireAdmin, (req, res) => {
 
 
 app.patch("/admin/users/:id/role", authMiddleware, requireAdmin, (req, res) => {
+    const userId = Number(req.params.id);
+    const userRole = req.body.role;
+            if (!Number.isInteger(userId) || userId <= 0) {
             });
         };
 });
