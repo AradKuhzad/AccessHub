@@ -230,6 +230,9 @@ app.patch("/admin/users/:id/role", authMiddleware, requireAdmin, (req, res) => {
 });
 
 app.delete("/admin/users/:id", authMiddleware, requireAdmin, (req, res) => {
+    const userId = Number(req.params.id);
+
+    if (!Number.isInteger(userId) || userId <= 0) {
         };
 });
 
