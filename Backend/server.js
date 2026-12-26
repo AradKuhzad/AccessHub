@@ -251,6 +251,9 @@ app.delete("/admin/users/:id", authMiddleware, requireAdmin, (req, res) => {
         const deleteU = db.prepare(`
             DELETE FROM users WHERE id = ?
             `).run(userId);
+
+            res.status(200).json({
+                message: "Successed!",
         };
 });
 
