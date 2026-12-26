@@ -208,6 +208,9 @@ app.patch("/admin/users/:id/role", authMiddleware, requireAdmin, (req, res) => {
             return res.status(400).json({
                 error: "Invalid Role!"
             });
+        };
+        const userBe = db.prepare(`
+            SELECT id, email, role FROM users WHERE id = ?
             });
         };
 });
