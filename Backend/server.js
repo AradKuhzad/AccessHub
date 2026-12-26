@@ -236,6 +236,9 @@ app.delete("/admin/users/:id", authMiddleware, requireAdmin, (req, res) => {
         return res.status(400).json({
             error: "Invalid User ID!"
         });
+    };
+
+    const userBe = db.prepare(`
         };
 });
 
