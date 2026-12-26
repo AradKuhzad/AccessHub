@@ -260,6 +260,9 @@ app.delete("/admin/users/:id", authMiddleware, requireAdmin, (req, res) => {
 
 
 app.get("/profile", authMiddleware, (req, res) => {
+    const { id, email, role } = req.user;
+    if (!Number.isInteger(id) || id <= 0 ||
+        typeof email !== 'string' || email.trim() === "" ||
         };
 });
 
