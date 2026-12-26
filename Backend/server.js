@@ -263,6 +263,9 @@ app.get("/profile", authMiddleware, (req, res) => {
     const { id, email, role } = req.user;
     if (!Number.isInteger(id) || id <= 0 ||
         typeof email !== 'string' || email.trim() === "" ||
+        role !== "ADMIN" && role !== "USER") {
+        return res.status(404).json({
+            error: "User Not Found!"
         };
 });
 
