@@ -254,6 +254,9 @@ app.delete("/admin/users/:id", authMiddleware, requireAdmin, (req, res) => {
 
             res.status(200).json({
                 message: "Successed!",
+                UserDelete: deleteU
+            });
+});
         };
 });
 
