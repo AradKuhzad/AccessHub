@@ -266,6 +266,9 @@ app.get("/profile", authMiddleware, (req, res) => {
         role !== "ADMIN" && role !== "USER") {
         return res.status(404).json({
             error: "User Not Found!"
+        });
+    };
+
         };
 });
 
